@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ORBITRON GAMING Tournament Registration</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Background Elements -->
+    <div class="bg-elements">
+        <div class="neon-circle purple-circle"></div>
+        <div class="neon-circle cyan-circle"></div>
+    </div>
+
+    <!-- Registration Container -->
+    <div class="container">
+        <div class="form-wrapper">
+            <div class="form-header">
+                <h1 class="glitch" data-text="ORBITRON">ORBITRON</h1>
+                <h2>TOURNAMENT REGISTRATION</h2>
+                <p>Enter the arena. Prove your worth.</p>
+            </div>
+
+            <form id="registrationForm" novalidate>
+                <!-- Username -->
+                <div class="input-group">
+                    <input type="text" id="username" name="username" placeholder=" " required autocomplete="off" aria-describedby="usernameError">
+                    <label for="username">Username</label>
+                    <span class="error-message" id="usernameError" role="alert" aria-live="polite"></span>
+                </div>
+
+                <!-- Email Address -->
+                <div class="input-group">
+                    <input type="email" id="email" name="email" placeholder=" " required autocomplete="off" aria-describedby="emailError">
+                    <label for="email">Email Address</label>
+                    <span class="error-message" id="emailError" role="alert" aria-live="polite"></span>
+                </div>
+
+                <!-- Phone Number -->
+                <div class="input-group">
+                    <input type="tel" id="phone" name="phone" placeholder=" " required autocomplete="off" inputmode="numeric" maxlength="10" aria-describedby="phoneError">
+                    <label for="phone">Phone Number</label>
+                    <span class="error-message" id="phoneError" role="alert" aria-live="polite"></span>
+                </div>
+
+                <!-- Gaming Role -->
+                <div class="input-group">
+                    <select id="role" name="role" required>
+                        <option value="" disabled selected>Select Class / Role</option>
+                        <option value="assassin">Assassin / Flanker</option>
+                        <option value="tank">Tank / Vanguard</option>
+                        <option value="support">Support / Healer</option>
+                        <option value="sniper">Sniper / Marksman</option>
+                    </select>
+                    <span class="error-message" id="roleError"></span>
+                </div>
+
+                <!-- Password -->
+                <div class="input-group">
+                    <input type="password" id="password" name="password" placeholder=" " required>
+                    <label for="password">Access Code (Password)</label>
+                    <div class="password-strength">
+                        <div class="strength-bar" id="strengthBar"></div>
+                    </div>
+                    <span class="strength-text" id="strengthText"></span>
+                    <span class="error-message" id="passwordError"></span>
+                </div>
+
+                <!-- Confirm Password -->
+                <div class="input-group">
+                    <input type="password" id="confirmPassword" name="confirmPassword" placeholder=" " required>
+                    <label for="confirmPassword">Verify Access Code</label>
+                    <span class="error-message" id="confirmPasswordError"></span>
+                </div>
+
+                <!-- Terms -->
+                <div class="checkbox-group">
+                    <input type="checkbox" id="terms" name="terms" required>
+                    <label for="terms">
+                        <span class="checkbox-custom"></span>
+                        I accept the <a href="#">Tournament Protocols</a>
+                    </label>
+                    <span class="error-message" id="termsError"></span>
+                </div>
+
+                <!-- Submit Button -->
+                <button type="submit" class="cyber-btn">
+                    <span class="btn-text">INITIALIZE LINK</span>
+                    <span class="btn-glitch"></span>
+                </button>
+            </form>
+        </div>
+
+        <!-- Success Modal -->
+        <div id="successModal" class="modal hidden">
+            <div class="modal-content glassmorphism">
+                <h2 class="neon-text-cyan">LINK ESTABLISHED</h2>
+                <p>Welcome to ORBITRON, Player.</p>
+                <button id="closeModal" class="cyber-btn-outline">CLOSE SECURE CHANNEL</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
